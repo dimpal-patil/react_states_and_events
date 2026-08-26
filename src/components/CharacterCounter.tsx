@@ -39,7 +39,7 @@ function CharacterCount({ text, minWords=25, maxWords=100, targetReadingTime=2}:
                         </div>
                         <div className="w-full h-4 bg-gray-200 rounded">
                         <div
-                            className="h-full bg-red-500 rounded"
+                            className="h-full bg-blue-500 rounded"
                             style={{ width: `${progress}%` }}
                         ></div>
                     </div>
